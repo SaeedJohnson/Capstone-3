@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37041299/README.md)
 # Capstone 3: EmporiUm Sales Analysis with Power BI
 
 **Analyst:** Saeed Johnson
