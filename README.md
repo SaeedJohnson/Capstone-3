@@ -15,4 +15,4 @@ A Power BI report analyzing four years of EmporiUm in-store and online sales (20
 2. Top-Selling Books
 
 ## Video walkthrough
-[Add link to recording here]
+Work in Progress
