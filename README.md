@@ -10,10 +10,6 @@ A Power BI report analyzing four years of EmporiUm in-store and online sales (20
 - `Capstone3_Sample_Sales.xlsx`: store sales, online sales, products, store locations, management team, and shipper list
 - `book_list.txt`: general bookstore titles and authors (textbooks excluded)
 
-## Files
-- `Johnson_capstone3.pbix`: the Power BI report
-- `cleaned_data/`: cleaned reference tables
-
 ## Report pages
 1. Northeast Sales Overview
 2. Top-Selling Books
